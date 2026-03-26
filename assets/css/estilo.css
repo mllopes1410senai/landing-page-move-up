@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Montserrat;
+}
+
+/* Menu */
+
+.menu{
+    background-color: #C10003;
+    height: 73px;
+}
+
+.planos{
+    color: white;
+    font-weight: bold;
+    margin-left: 650px;
+    margin-bottom: 100px;
+    padding-bottom: 30px;
+    
+}
+
+.equipe{
+    color: white;
+    font-weight: bold;
+    margin-left: 40px;
+}
+
+.dicas{
+    color: white;
+    font-weight: bold;
+    margin-left: 40px;
+}
+
+.avaliacao-gratis{
+    background-color: white;
+    color: #C10003;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 8px;
+    margin-left: 40px;
+}
+
+.logo-menu{
+    margin-left: 30px;
+    margin-bottom: -23px;
+}
+
+/* Banner */
+
+.banner{
+    background-image: url(../img/fundo-banner.png); 
+    height: 545px;
+    background-repeat: no-repeat;
+}
+
+
+.slogan{
+    text-align: center;
+    font-weight: bold;
+    color: black;
+    padding-top: 175px;
+    font-size: 22;
+}
+
+.frase-efeito{
+    text-align: center;
+    padding-top: 20px;
+    font-style: italic;
+}
+
+.agende-gratis{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    display: inline-block;
+    margin-top: 30px;
+    margin-left: 500px;
+    
+}
+
+/* Nossos Planos */
+
+.nossos-planos{
+    background-image: url(../img/fundo-planos.png);
+    height: 614;
+    text-align: center;
+}
+
+.nome-plano{
+    font-weight: bold;
+    font-size: 18;
+    display: inline-block;
+    margin-top: 70px;
+}
+
+.elementos-plano{
+    font-size: 18;
+    font-style: italic;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.preco{
+    font-weight: bold;
+    font-size: 18;
+    display: inline-block;
+    margin-top: 30px;
+}
+
+.starter{
+    background-color: #C7C7C7;
+    opacity: 80%;
+    display: inline-block;
+    height: 432;
+    width: 265;
+    border-radius: 10px;
+}
+
+.pro{
+    background-color: #C7C7C7;
+    opacity: 80%;
+    display: inline-block;
+    height: 432;
+    width: 265;
+    border-radius: 10px;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+.elite{
+    background-color: #C7C7C7;
+    opacity: 80%;
+    display: inline-block;
+    height: 432;
+    width: 265;
+    border-radius: 10px;
+}
+
+.titulo-planos{
+    color: black;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    padding: 30px;
+}
+
+
+
+/* Treinadores e Instrutores */
+
+.titulo-equipe{
+    color: #C10003;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    padding: 30px;
+    font-size: 25;
+}
+
+.treinadores-e-instrutores{
+    background-image: url(../img/fundo-treinadores-e-instrutores.png);
+    height: 526;
+    text-align: center;
+       
+}
+
+.nome-profissional{
+    display: inline-block;
+    font-weight: bold;
+}
+
+.texto-profissional{
+    display: inline-block;
+    font-style: italic;
+}
+
+.ricardo-silva{
+    display: inline-block;
+    margin-right: 100px;
+    margin-top: 80px;
+}
+
+.daiane-costa{
+    display: inline-block;
+    margin-right: 100px;
+}
+
+.fernando-lins{
+    display: inline-block;
+}
+
+/* Agende sua avaliação física gratuita */
+
+.formulario{
+    height: 558px;
+    background-image: url(../img/fundo-formulario.png);
+    background-repeat: no-repeat;
+}
+
+.titulo-formulario{
+    color: #C10003;
+    font-weight: bold;
+    font-style: italic;
+    text-align: left;
+    padding: 30px;
+    font-size: 25;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+input{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding-right: 682px;
+    padding-bottom: 15px;
+    margin-left: 30px;
+}
+
+label{
+    font-weight: bold;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+.data{
+    padding-right: 132px;
+}
+
+button{
+    background-color: #C10003;
+    color: white;
+    padding-right: 30px;
+    padding-left: 30px;
+    margin-left: 20px;
+    border-radius: 10px;
+    font-size: 18;
+    font-weight: bold;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+/* Dicas */
+.dicas-bloco{
+    background-image: url(../img/fundo-planos.png);
+    height: 435;
+    text-align: center;
+}
+
+.titulo-dicas{
+    color: black;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    padding-top: 50px;
+    font-size: 25;
+}
+
+.texto-dicas{
+    display: inline-block;
+    font-weight: bold;
+}
+
+.imagens-dicas{
+    display: inline-block;
+    width: 250px;
+    margin-bottom: 10px;
+
+}
+
+.itens-dicas{
+    display: inline-block;
+    padding-top: 70px;
+}
+
+/* Footer */
+.footer{
+    background-color: #C10003;
+    height: 250px;
+    text-align: center;
+}
+
+.titulo-footer{
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.textos-footer{
+    color: white;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.logo-footer{
+    padding-top: 10px;
+}
+
+.elementos-footer{
+    display: inline-block;
+    padding-right: 50px;
+    padding-top: 10px;
+    
+}
